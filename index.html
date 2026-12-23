@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>EndoJournal | 6-Month Endometriosis Symptom Journal (Printable PDF)</title>
 <meta name="claude:search" content="A one-page website for EndoJournal, a printable six-month symptom journal. It shows the journal cover on a bright pink background, a short description of what is inside, and a button to buy the PDF on Etsy. Also called a landing page or link page.">
-<meta name="description" content="EndoJournal is an undated, 6-month endometriosis symptom journal and tracker. Daily check-ins, weekly recaps, flare pages and appointment pages help you know your body and describe your pain clearly to your doctor. Printable PDF on Etsy.">
+<meta name="description" content="EndoJournal is an undated, 6-month endometriosis symptom journal and tracker. Track pain, periods, medications and symptoms, with weekly and monthly recaps, a medical history, flare pages and appointment recaps. Printable PDF on Etsy.">
 <link rel="canonical" href="https://theendojournal.com/">
 <meta name="robots" content="index, follow">
 <meta name="author" content="Victoria, founder of EndoJournal">
@@ -58,7 +58,7 @@
       "@type": "Product",
       "name": "EndoJournal: 6-Month Endometriosis Symptom Journal (Printable PDF)",
       "image": "https://theendojournal.com/img/og-image.jpg",
-      "description": "An undated, 6-month endometriosis symptom journal with daily check-ins, weekly recaps, flare pages, appointment pages and monthly learn pages drawn from published research.",
+      "description": "An undated, 6-month endometriosis symptom journal with daily check-ins for pain, period, medications and other symptoms, weekly and monthly recaps, a medical history, flare pages, appointment recaps and monthly learn pages drawn from published research.",
       "brand": {"@id": "https://theendojournal.com/#org"},
       "url": "https://www.etsy.com/listing/4644473198/endojournal-endometriosis-symptom"
     }
@@ -99,6 +99,20 @@ h2{font-size:clamp(34px,4.5vw,48px);margin-bottom:12px}
 .items h3{font-size:25px;margin-bottom:6px}
 .items p{margin:0;color:var(--soft);font-size:16px}
 .dot{width:14px;height:14px;border-radius:50%;margin-bottom:14px}
+.facts{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 32px;padding:0;list-style:none}
+.facts li{background:var(--red);color:#fff;font-weight:600;font-size:16px;border-radius:999px;padding:8px 18px}
+.day{background:#fff;border-radius:28px;padding:32px;margin-bottom:20px}
+.day h3{font-size:36px;margin-bottom:8px}
+.day>p{margin:0 0 20px;color:var(--soft);max-width:38em}
+.bubbles{display:flex;flex-wrap:wrap;gap:12px;margin:0;padding:0;list-style:none}
+.bubbles li{border-radius:26px;padding:12px 20px;background:#FDE3EC;font-size:16px;line-height:1.4;color:#3a2a2a}
+.bubbles li:nth-child(3n+2){background:#E9E5FC}
+.bubbles li:nth-child(3n){background:#FDE4DC}
+.bubbles b{display:block;font-weight:600;color:#a3161c}
+.items li{border-radius:28px;padding:26px;display:flex;flex-direction:column;align-items:flex-start}
+.items img{width:46px;height:46px;object-fit:contain;margin-bottom:14px}
+.items .n{margin-top:auto;padding-top:14px;font-weight:600;font-size:15px;color:#a3161c}
+@media(max-width:760px){.day{padding:24px 20px}.bubbles li{flex:1 1 100%;border-radius:20px}}
 .shots{background:var(--tint)}
 .pics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
 .pics img{border-radius:16px}
@@ -147,21 +161,41 @@ footer .ig:hover{color:var(--red)}
   <div class="wrap">
     <h2>What's inside</h2>
     <p class="intro">Designed to be easy on low-energy days. Circle what fits, skip anything, and bring it with you to your next appointment.</p>
+    <ul class="facts"><li>118 pages</li><li>26 weeks</li><li>Undated, start any day</li><li>Instant PDF download</li></ul>
+    <div class="day">
+      <h3>Daily check-ins</h3>
+      <p>A quick page for all seven days of the week. Here is everything you can keep track of:</p>
+      <ul class="bubbles">
+        <li><b>Pain level</b>0 to 10, and what time of day</li>
+        <li><b>Where it hurt</b>mark it on a front and back body map</li>
+        <li><b>What it felt like</b>cramping, stabbing, aching, burning and more</li>
+        <li><b>Your period</b>none, spotting, light, medium or heavy</li>
+        <li><b>Other symptoms</b>bloating, bowel, bladder, nausea, fatigue, low mood</li>
+        <li><b>What it got in the way of</b>work, sleep, eating, plans, sex and more</li>
+        <li><b>Medications</b>circle your regular ones as taken, write down any extras</li>
+        <li><b>What helped</b>even a little</li>
+        <li><b>A good moment</b>because there is more to your day than pain</li>
+      </ul>
+    </div>
     <ul class="items">
-      <li><div class="dot" style="background:var(--red)"></div><h3>Daily check-ins</h3><p>About a minute a day, all seven days: how strong, what it felt like, where it hurts, what helped and a good moment.</p></li>
-      <li><div class="dot" style="background:var(--pink)"></div><h3>Weekly recaps</h3><p>A quick look back at your week, with patterns at a glance and a small win.</p></li>
-      <li><div class="dot" style="background:var(--orange)"></div><h3>Flare pages</h3><p>A flare log and twelve flare pages to note what happened while it's fresh.</p></li>
-      <li><div class="dot" style="background:var(--lilac)"></div><h3>Appointment pages</h3><p>Prepare your questions and keep a recap of what was said and what comes next.</p></li>
-      <li><div class="dot" style="background:var(--red)"></div><h3>Learn pages</h3><p>Short monthly reading drawn from published research, with sources listed.</p></li>
-      <li><div class="dot" style="background:var(--pink)"></div><h3>Undated, 26 weeks</h3><p>Start any day. Print at home or fill it in on a tablet.</p></li>
+      <li><img src="img/ovals.png" width="46" height="46" alt=""><h3>Weekly recaps</h3><p>Color in your pain for the week and mark period and medication days underneath, so you can see if they line up. Add what helped and a small win.</p><span class="n">26 weeks</span></li>
+      <li><img src="img/clover.png" width="46" height="46" alt=""><h3>Monthly recaps</h3><p>One page that pulls your weeks together: when your harder days came, what kept coming back, where it hurt most and what to ask next.</p><span class="n">6 recaps</span></li>
+      <li><img src="img/heart.png" width="46" height="46" alt=""><h3>Medical history</h3><p>Your diagnoses, medications, allergies, surgeries and tests, period basics, family history and care team, all in one place.</p><span class="n">2 pages</span></li>
+      <li><img src="img/arch.png" width="46" height="46" alt=""><h3>Appointment recaps</h3><p>Fill one in before a visit: the one thing you want to say, how pain affects your days, what you've tried, your questions and next steps.</p><span class="n">3 recaps</span></li>
+      <li><img src="img/flower.png" width="46" height="46" alt=""><h3>Flare pages</h3><p>For days when a check-in isn't enough. Write what happened, what you tried and what changed. A flare log keeps them easy to find.</p><span class="n">12 pages and a log</span></li>
+      <li><img src="img/clover.png" width="46" height="46" alt=""><h3>Learn pages</h3><p>Short reading on endometriosis, one topic a month, written from published research with the sources listed.</p><span class="n">6 topics</span></li>
+      <li><img src="img/heart.png" width="46" height="46" alt=""><h3>A filled-in example</h3><p>See how it looks in use with Elena, a made-up person, including a day with only enough energy for a number.</p><span class="n">2 pages</span></li>
+      <li><img src="img/ovals.png" width="46" height="46" alt=""><h3>Easy to find your way</h3><p>Page numbers, a contents page you can tap on a tablet, bookmarks for each month, and notes pages at the back.</p><span class="n">Print or tablet</span></li>
     </ul>
   </div>
 </section>
 
 <section class="shots">
   <div class="wrap pics">
-    <img src="img/03_checkin.jpg" width="1400" height="1050" loading="lazy" alt="A week of daily check-in pages">
-    <img src="img/05_flare_appt.jpg" width="1400" height="1050" loading="lazy" alt="Flare and appointment pages">
+    <img src="img/03_daily.jpg" width="1400" height="1050" loading="lazy" alt="A daily check-in page filled in with a made-up example">
+    <img src="img/04_weekly.jpg" width="1400" height="1050" loading="lazy" alt="A week at a glance: a color-in pain chart with period and medication days">
+    <img src="img/05_monthly.jpg" width="1400" height="1050" loading="lazy" alt="A monthly recap page with a pain chart for each week">
+    <img src="img/06_appointments.jpg" width="1400" height="1050" loading="lazy" alt="Medical history, flare and appointment recap pages">
   </div>
 </section>
 
